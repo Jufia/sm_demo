@@ -1,0 +1,21 @@
+tool_name: ANSWER
+
+description: |
+  When to use:
+    When the final molecular structure is determined.
+
+  Parameters:
+    answer: The final answer string that directly addresses the overall goal.
+
+  Goal:
+  - Read the overall task and constrains carefully.
+  - Synthesize all available evidence (spectra, candidates, constraints).
+  - Return the final molecular structure as a SMILES string or other concise format.
+
+  Output Format:
+  {{
+    "tool": "ANSWER",
+    "params": {{
+      "answer": "SMILES of the final molecule."
+    }}
+  }}

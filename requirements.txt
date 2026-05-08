@@ -1,0 +1,8 @@
+# SpecAgent 依赖
+langgraph>=0.2.0
+# LLM 调用
+openai>=1.0.0
+# 配置管理
+pyyaml>=6.0
+# HTTP 客户端（MS API 调用）
+httpx>=0.25.0

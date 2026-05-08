@@ -1,0 +1,23 @@
+tool_name: MS_RETRIEVE_SIMILES
+
+description: |
+  This tool retrieves structurally or spectrally similar molecules from a prebuilt molecular vector database based on the input mass spectrometry (MS) data.  
+  It embeds the input spectrum into a latent space and finds compounds with the closest spectral or structural representations.
+
+  When to use:
+    - When searching for compounds with spectra similar to a given MS input
+    - When exploring structural analogs or potential matches from a known database
+    - When validating MS-based predictions against existing spectral libraries
+
+  Parameters:
+    ms_data: The mass spectrometry data used as the query
+    top_k: Number of similar molecules to retrieve (optional, default = 10)
+
+  Format:
+    {{
+      "tool": "MS_RETRIEVE_SIMILES",
+      "params": {{
+        "ms_data": "MS_data_here",
+        "top_k": 10,
+      }}
+    }}
